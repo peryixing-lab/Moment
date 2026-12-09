@@ -1,4 +1,25 @@
-# Moment（此刻）
+<h1 align="center">Moment（此刻）</h1>
+
+<p align="center">
+  <strong>HarmonyOS 场景化信息与可交互动态桌面卡片应用 · 课表 / 待办 / 番茄钟多信号自动排优</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HarmonyOS-API%2026%20%C2%B7%20Stage-111111?style=flat-square" alt="HarmonyOS API 26 Stage" />
+  <img src="https://img.shields.io/badge/ArkTS-ArkUI%20%C2%B7%20Dynamic%20Form-2563EB?style=flat-square" alt="ArkTS ArkUI Dynamic Form" />
+  <img src="https://img.shields.io/badge/Form%20Factor-Phone%20%C2%B7%202in1%20%E8%87%AA%E7%94%B1%E7%AA%97%E5%8F%A3-0EA5E9?style=flat-square" alt="Phone and 2in1" />
+  <img src="https://img.shields.io/badge/Privacy-Local--First-059669?style=flat-square" alt="Local-First" />
+</p>
+
+<p align="center">
+  <a href="#快速开始与权限说明"><strong>快速开始</strong></a> ·
+  <a href="#桌面卡片预览">卡片预览</a> ·
+  <a href="#这个应用能帮你搞定什么">核心功能</a> ·
+  <a href="#多端适配与技术架构">技术架构</a> ·
+  <a href="#项目结构">项目结构</a>
+</p>
+
+---
 
 > 信息不必寻找，它会在合适的时候出现——把原本分散在课表、待办清单与番茄钟里的信息，按你当下所处的时间、地点和 Wi-Fi 自动排到桌面与眼前。
 
@@ -85,7 +106,7 @@ git clone https://github.com/peryixing-lab/Moment.git
 
 ---
 
-## 仓库地图
+## 项目结构
 
 ```text
 Moment/
