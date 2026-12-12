@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <strong>简体中文</strong> · <a href="./README.en.md">English</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/HarmonyOS-API%2026%20%C2%B7%20Stage-111111?style=flat-square" alt="HarmonyOS API 26 Stage" />
   <img src="https://img.shields.io/badge/ArkTS-ArkUI%20%C2%B7%20Dynamic%20Form-2563EB?style=flat-square" alt="ArkTS ArkUI Dynamic Form" />
   <img src="https://img.shields.io/badge/Form%20Factor-Phone%20%C2%B7%202in1%20%E8%87%AA%E7%94%B1%E7%AA%97%E5%8F%A3-0EA5E9?style=flat-square" alt="Phone and 2in1" />
